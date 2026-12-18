@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Welber Macedo 👋</h1>
+<h1 align="center">Olá, eu sou o Welber 👋</h1>
 
 <p align="center">
   <b>Engenheiro de Software · Tech Lead · Professor Universitário</b><br>
